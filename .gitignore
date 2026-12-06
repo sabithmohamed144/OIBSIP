@@ -29,8 +29,8 @@ Thumbs.db
 *.log
 *.tmp
 
-# Model artifacts
-a*.pkl
+# Model artifacts: review size, trust, and portability before adding
+*.pkl
 *.pickle
 *.joblib
 *.h5
