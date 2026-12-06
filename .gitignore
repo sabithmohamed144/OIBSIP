@@ -29,7 +29,7 @@ Thumbs.db
 *.log
 *.tmp
 
-# Model artifacts: review size, trust, and portability before adding
+# Model artifacts
 *.pkl
 *.pickle
 *.joblib
@@ -38,9 +38,10 @@ Thumbs.db
 *.pt
 *.pth
 
-# Dataset formats: verify redistribution rights and size before adding
+# Dataset files: review redistribution rights and size before adding
 *.csv
 *.tsv
+*.data
 *.xlsx
 *.zip
 *.7z
