@@ -1,16 +1,16 @@
-# OIBSIP — Oasis Infobyte Data Science Internship
+# OIBSIP — Oasis Infobyte Data Analytics Internship
 
-A portfolio of five data science projects completed during the Oasis Infobyte Internship Program. Each project folder contains its Jupyter notebook and available supporting screenshots and local data files.
+A portfolio of five data analytics projects completed during the Oasis Infobyte Internship Program. Each project folder contains its Jupyter notebook and available supporting screenshots and local data files.
 
 ## Projects
 
 | Task | Project | Notebook |
 |---|---|---|
-| 1 | Iris Flower Classification | [Iris_Classification.ipynb](Data_Science/Task1_Iris_Classification/Iris_Classification.ipynb) |
-| 2 | Unemployment Analysis | [Unemployment_Analysis.ipynb](Data_Science/Task2_Unemployment_Analysis/Unemployment_Analysis.ipynb) |
-| 3 | Car Price Prediction | [car_price_prediction.ipynb](Data_Science/Task3_Car_Price_Prediction/car_price_prediction.ipynb) |
-| 4 | Email Spam Detection | [Email_Spam_Detection.ipynb](Data_Science/Task4_Email_Spam_Detection/Email_Spam_Detection.ipynb) |
-| 5 | Sales Prediction | [Sales_Prediction.ipynb](Data_Science/Task5_Sales_Prediction/Sales_Prediction.ipynb) |
+| 1 | Iris Flower Classification | [Iris_Classification.ipynb](Data_Analytics/Task1_Iris_Classification/Iris_Classification.ipynb) |
+| 2 | Unemployment Analysis | [Unemployment_Analysis.ipynb](Data_Analytics/Task2_Unemployment_Analysis/Unemployment_Analysis.ipynb) |
+| 3 | Car Price Prediction | [car_price_prediction.ipynb](Data_Analytics/Task3_Car_Price_Prediction/car_price_prediction.ipynb) |
+| 4 | Email Spam Detection | [Email_Spam_Detection.ipynb](Data_Analytics/Task4_Email_Spam_Detection/Email_Spam_Detection.ipynb) |
+| 5 | Sales Prediction | [Sales_Prediction.ipynb](Data_Analytics/Task5_Sales_Prediction/Sales_Prediction.ipynb) |
 
 ## Project summaries
 
@@ -24,7 +24,7 @@ A portfolio of five data science projects completed during the Oasis Infobyte In
 
 ```text
 OIBSIP/
-├── Data_Science/
+├── Data_Analytics/
 │   ├── Task1_Iris_Classification/
 │   ├── Task2_Unemployment_Analysis/
 │   ├── Task3_Car_Price_Prediction/
